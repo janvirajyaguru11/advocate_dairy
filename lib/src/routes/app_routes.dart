@@ -1,0 +1,93 @@
+part of 'app_pages.dart';
+
+abstract class Routes {
+  Routes._();
+
+  static const splashView = _Paths.splashView;
+  static const dashBoardView = _Paths.dashBoardView;
+  static const boardView = _Paths.boardView;
+  static const clientView = _Paths.clientView;
+  static const caseView = _Paths.caseView;
+  static const toDoView = _Paths.toDoView;
+  static const moreView = _Paths.moreView;
+  static const nextDateView = _Paths.nextDateView;
+  static const caseTransferView = _Paths.caseTransferView;
+  static const clientDetailsView = _Paths.clientDetailsView;
+  static const editClientView = _Paths.editClientView;
+  static const addCaseView = _Paths.addCaseView;
+  static const caseDetails = _Paths.caseDetails;
+  static const historyDetailView = _Paths.historyDetailView;
+  static const toDoDetailsView = _Paths.toDoDetailsView;
+  static const myProfileView = _Paths.myProfileView;
+  static const changePasswordView = _Paths.changePasswordView;
+  static const associateView = _Paths.associateView;
+  static const associateDetailsView = _Paths.associateDetailsView;
+  static const editAssociateView = _Paths.editAssociateView;
+  static const overView = _Paths.overView;
+  static const transactionView = _Paths.transactionView;
+  static const invoiceView = _Paths.invoiceView;
+  static const receiptsView = _Paths.receiptsView;
+  static const receivableView = _Paths.receivableView;
+  static const clientDetailsCaseTabView = _Paths.clientDetailsCaseTabView;
+  static const clientDetailsDetailsTabView = _Paths.clientDetailsDetailsTabView;
+  static const historyCourtTransferTabView = _Paths.historyCourtTransferTabView;
+  static const caseHistoryTabView = _Paths.caseHistoryTabView;
+  static const registerView = _Paths.registerView;
+  static const loginView = _Paths.loginView;
+  static const aboutUs = _Paths.aboutUs;
+  static const upgradePlanView = _Paths.upgradePlanView;
+  static const appointmentView = _Paths.appointmentView;
+  static const addAppointmentView = _Paths.addAppointmentView;
+  static const selectStatusView = _Paths.selectStatusView;
+  static const userDetailsView = _Paths.userDetailsView;
+  static const weatherView = _Paths.weatherView;
+  static const fileView = _Paths.fileView;
+  static const companyDetailsView = _Paths.companyDetailsView;
+  static const imageView = _Paths.imageView;
+}
+
+abstract class _Paths {
+  _Paths._();
+
+  static const splashView = '/splashView';
+  static const dashBoardView = '/dashBoardView';
+  static const boardView = '/boardView';
+  static const clientView = '/clientView';
+  static const caseView = '/caseView';
+  static const toDoView = '/toDoView';
+  static const moreView = '/moreView';
+  static const nextDateView = '/nextDateView';
+  static const caseTransferView = '/caseTransferView';
+  static const clientDetailsView = '/clientDetailsView';
+  static const editClientView = '/editClientView';
+  static const addCaseView = '/addCaseView';
+  static const caseDetails = '/caseDetails';
+  static const historyDetailView = '/historyDetailView';
+  static const toDoDetailsView = '/toDoDetailsView';
+  static const myProfileView = '/myProfileView';
+  static const changePasswordView = '/changePasswordView';
+  static const associateView = '/associateView';
+  static const associateDetailsView = '/associateDetailsView';
+  static const editAssociateView = '/editAssociateView';
+  static const overView = '/overView';
+  static const invoiceView = '/invoiceView';
+  static const transactionView = '/transactionView';
+  static const receiptsView = '/receiptsView';
+  static const receivableView = '/receivableView';
+  static const clientDetailsCaseTabView = '/clientDetailsCaseTabView';
+  static const clientDetailsDetailsTabView = '/clientDetailsDetailsTabView';
+  static const historyCourtTransferTabView = '/historyCourtTransferTabView';
+  static const caseHistoryTabView = '/caseHistoryTabView';
+  static const registerView = '/registerView';
+  static const loginView = '/loginView';
+  static const aboutUs = '/aboutUs';
+  static const upgradePlanView = '/upgradePlanView';
+  static const appointmentView = '/appointmentView';
+  static const addAppointmentView = '/addAppointmentView';
+  static const selectStatusView = '/selectStatusView';
+  static const userDetailsView = '/userDetailsView';
+  static const weatherView = '/weatherView';
+  static const fileView = '/fileView';
+  static const companyDetailsView = '/companyDetailsView';
+  static const imageView = '/imageView';
+}
